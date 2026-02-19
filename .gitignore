@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js
+your-next-app/.next/
+your-next-app/out/
+
+# Gatsby
+your-gatsby-app/.cache/
+your-gatsby-app/public/
+
+# Expo
+your-expo-app/.expo/
+
+# Remix
+your-remix-app/.react-router/
+your-remix-app/build/
+
+# General
+.DS_Store
+*.log
+.env
+.env.local
